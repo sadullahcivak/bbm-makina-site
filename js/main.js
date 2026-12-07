@@ -154,6 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="product-info">
                     <h3 class="product-title">${title}</h3>
                     <p class="product-desc">${desc}</p>
+                    ${currentLang === 'tr' ? `<a href="${({kolekfor:'kollektor-imalati', 'talaşli':'pano-ayagi-imalati', sase:'sase-imalati', baglanti:'nipel-imalati'})[product.category]}.html">Teknik bilgiler ve imalat detayları</a>` : ''}
                     <div class="product-actions">
                         <button class="product-btn-detail" data-id="${product.id}">${detailBtnText}</button>
                         <a href="#" class="product-btn-whatsapp" data-title="${title}">
