@@ -1,14 +1,10 @@
 # =====================================================
 # robots.txt - BBM Makina Ve Pompa Ekipmanları
-# https://www.bbmmakina.com (domain'inizi güncelleyin)
+# https://bbmmakina.com (domain'inizi güncelleyin)
 # =====================================================
 
 User-agent: *
 Allow: /
 
-# Taranmasını istemediğimiz dosyalar
-Disallow: /js/
-Disallow: /css/
-
 # Sitemap konumu
-Sitemap: https://www.bbmmakina.com/sitemap.xml
+Sitemap: https://bbmmakina.com/sitemap.xml

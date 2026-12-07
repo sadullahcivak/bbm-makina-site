@@ -1,59 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- Ana Sayfa -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.bbmmakina.com/</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <!-- Çok dilli sayfalar için hreflang -->
-    <xhtml:link rel="alternate" hreflang="tr" href="https://www.bbmmakina.com/?lang=tr"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.bbmmakina.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.bbmmakina.com/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.bbmmakina.com/?lang=ar"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.bbmmakina.com/"/>
+    <loc>https://bbmmakina.com/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
-
-  <!-- Hakkımızda -->
-  <url>
-    <loc>https://www.bbmmakina.com/#about</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- İmalat Süreci -->
-  <url>
-    <loc>https://www.bbmmakina.com/#process</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- Ürün Grupları -->
-  <url>
-    <loc>https://www.bbmmakina.com/#products</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Referanslar -->
-  <url>
-    <loc>https://www.bbmmakina.com/#references</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- İletişim -->
-  <url>
-    <loc>https://www.bbmmakina.com/#contact</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
 </urlset>
