@@ -111,9 +111,9 @@ document.addEventListener('DOMContentLoaded', () => {
     updateActiveSection();
 
     const productsData = [
-        { id: 'kolekfor-1', category: 'kolekfor', image: 'assets/kollektor-disli-uclar.png' },
-        { id: 'konsol-1',  category: 'talaşli',  image: 'assets/urun_8_pro.jpg' },
-        { id: 'konsol-2',  category: 'talaşli',  image: 'assets/urun_9_pro.jpg' },
+        { id: 'kolekfor-1', category: 'kolekfor', image: 'assets/kollektor-imalati.jpg' },
+        { id: 'konsol-1',  category: 'talaşli',  image: 'assets/pano-ayagi-tekli.jpg' },
+        { id: 'konsol-2',  category: 'talaşli',  image: 'assets/pano-ayagi-ciftli.jpg' },
         { id: 'sase-1', category: 'sase', image: 'assets/sase-katalog.png' },
         { id: 'nipel-1',   category: 'baglanti', image: 'assets/urun_1_pro.jpg' },
         { id: 'flanş-2',   category: 'baglanti', image: 'assets/urun_4_pro.jpg' },
